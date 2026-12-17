@@ -2489,6 +2489,25 @@
         }
       ]
     },
+    "https://github.com/pulumi/agent-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add pulumi/agent-skills",
+          "approved": "2026-12-17"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install pulumi",
+          "approved": "2026-12-17"
+        },
+        {
+          "label": "Codex",
+          "command": "codex plugin marketplace add pulumi/agent-skills",
+          "approved": "2026-12-17"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

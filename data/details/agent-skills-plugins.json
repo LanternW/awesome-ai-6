@@ -3692,5 +3692,45 @@
       "docs": "https://clerk.com/docs/guides/ai/skills"
     },
     "checked": "2026-12-17"
+  },
+  "https://github.com/pulumi/agent-skills": {
+    "summary": "Pulumi Agent Skills is Pulumi's official collection of skills for infrastructure as code. Migration skills convert Terraform, AWS CDK, CloudFormation and Azure ARM or Bicep projects to Pulumi. Pulumi skills cover best practices, component authoring, the Automation API, Pulumi ESC secrets, debugging failed updates, provider upgrades and Pulumi Delivery pipelines. Further plugin groups cover provider repository maintenance and handing work off to Pulumi Neo.",
+    "pricing": "Free and Apache 2.0 licensed; some skills use paid Pulumi Cloud features.",
+    "requirements": "An agent that supports Agent Skills or plugins; the Pulumi CLI for most workflows.",
+    "maker": "Pulumi",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Terraform and CDK migration",
+      "Pulumi best practices",
+      "Component authoring",
+      "Pulumi ESC secrets",
+      "Failed-update debugging"
+    ],
+    "useCases": [
+      "Migrating a Terraform project to Pulumi",
+      "Writing reusable components",
+      "Debugging a failed pulumi up"
+    ],
+    "gettingStarted": [
+      "Add the marketplace and install the pulumi plugin with the commands on this page.",
+      "Install the migration plugin separately if moving from another tool.",
+      "Ask the agent to review a Pulumi program against best practices.",
+      "Use the skills CLI to install them into other agents."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Some skills depend on Pulumi Cloud features such as Neo or Delivery."
+    ],
+    "links": {
+      "website": "https://www.pulumi.com",
+      "github": "https://github.com/pulumi/agent-skills"
+    },
+    "checked": "2026-12-17"
   }
 }

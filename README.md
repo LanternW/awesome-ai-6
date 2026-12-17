@@ -809,6 +809,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add clerk/skills`
   - Claude Code: `/plugin install clerk@clerk-skills`
   - npx: `npx skills add clerk/skills`
+- [Pulumi Agent Skills](https://github.com/pulumi/agent-skills) - Pulumi's Agent Skills for writing and operating Pulumi programs and migrating Terraform, AWS CDK, CloudFormation and Azure ARM projects to Pulumi. `OSS`
+  - Claude Code: `/plugin marketplace add pulumi/agent-skills`
+  - Claude Code: `/plugin install pulumi`
+  - Codex: `codex plugin marketplace add pulumi/agent-skills`
 
 ### Skill Managers & Directories
 
