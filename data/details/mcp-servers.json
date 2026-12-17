@@ -7148,5 +7148,44 @@
       "pricing": "https://basecamp.com/pricing"
     },
     "checked": "2026-12-17"
+  },
+  "https://dev.evernote.com/mcp": {
+    "summary": "Evernote MCP is Evernote's hosted server that gives MCP-compatible AI tools access to an Evernote account. Agents can find notes by meaning or keyword, draft new notes, organize notebooks and tags, manage tasks and handle attachments, always within what the account allows. Authentication happens over OAuth, so there is no API key to copy. The server is in beta and rolling out gradually.",
+    "pricing": "Free to connect; Evernote has a free plan and paid plans.",
+    "requirements": "An Evernote account and an MCP client that supports remote servers with OAuth.",
+    "maker": "Evernote",
+    "license": "Proprietary",
+    "highlights": [
+      "Hosted with OAuth sign-in",
+      "Semantic and keyword note search",
+      "Notebooks and tags",
+      "Tasks",
+      "Attachments"
+    ],
+    "useCases": [
+      "Finding an old note from a vague description",
+      "Drafting meeting notes into a notebook",
+      "Turning notes into tasks"
+    ],
+    "gettingStarted": [
+      "Add the server URL from Evernote's developer page to the MCP client.",
+      "Sign in to Evernote when the client asks.",
+      "Ask the agent to find a note on a topic.",
+      "Check the known limitations page while the server is in beta."
+    ],
+    "worksWith": [
+      "Claude Desktop",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "limitations": [
+      "In beta: tools and supported clients may change, and access is rolling out gradually."
+    ],
+    "links": {
+      "website": "https://evernote.com",
+      "docs": "https://dev.evernote.com/mcp",
+      "pricing": "https://evernote.com/compare-plans"
+    },
+    "checked": "2026-12-17"
   }
 }

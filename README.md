@@ -616,6 +616,7 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http airtable https://mcp.airtable.com/mcp`
 - [Basecamp MCP](https://basecamp.com/ai) - Basecamp's hosted server for projects, to-dos, card tables, message boards, docs, schedules and Campfire chats. `Freemium`
   - Claude Code: `claude mcp add --transport http basecamp https://mcp.basecamp.com/mcp`
+- [Evernote MCP](https://dev.evernote.com/mcp) - Evernote's hosted server for searching, reading and creating notes, notebooks, tags, tasks and attachments, in beta. `Freemium`
 
 ### Design & Creative
 
