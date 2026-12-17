@@ -433,6 +433,9 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [Optuna MCP](https://github.com/optuna/optuna-mcp) - The Optuna project's server that lets an agent run hyperparameter optimization studies, add trials, plot results and open the Optuna Dashboard. `OSS`
 - [CircleCI MCP Server](https://circleci.com/docs/guides/toolkit/circleci-mcp-overview/) - CircleCI's hosted server for inspecting projects, pipelines, failed jobs, logs, tests and artifacts and for rerunning or canceling workflows. `Freemium`
   - Claude Code: `claude mcp add --transport http circleci-mcp-server https://mcp.circleci.com/v1/mcp`
+- [Clerk MCP Server](https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server) - Clerk's hosted server for creating and configuring Clerk applications, managing users and Organizations, setting up production domains and getting SDK snippets. `Freemium`
+  - Claude Code: `claude mcp add clerk --transport http https://mcp.clerk.com/mcp`
+  - Codex: `codex mcp add clerk --url https://mcp.clerk.com/mcp`
 
 ### Databases & Data
 

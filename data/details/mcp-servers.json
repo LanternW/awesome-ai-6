@@ -6905,5 +6905,45 @@
       "pricing": "https://circleci.com/pricing/"
     },
     "checked": "2026-12-17"
+  },
+  "https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server": {
+    "summary": "The Clerk MCP Server is Clerk's hosted server for its authentication and user-management platform. Account tools create and configure applications, list, create and update users, inspect Organizations and memberships, check domains and DNS records and set up production instances. SDK snippet tools return ready-to-use code patterns for common Clerk features. Every tool requires signing in with a Clerk account, the server acts with that user's workspace role, and it never returns secret keys.",
+    "pricing": "Free to connect; Clerk has a free plan and paid plans based on usage.",
+    "requirements": "A Clerk account and an MCP client with OAuth sign-in for remote servers, or the mcp-remote bridge for clients without it.",
+    "maker": "Clerk",
+    "license": "Proprietary",
+    "highlights": [
+      "Hosted with Clerk account sign-in",
+      "User and Organization management",
+      "Production domain and DNS checks",
+      "SDK code snippets",
+      "Write tools flagged for confirmation"
+    ],
+    "useCases": [
+      "Setting up Clerk in a new project",
+      "Looking up or updating users from a chat",
+      "Preparing a production instance"
+    ],
+    "gettingStarted": [
+      "Add the hosted server with a command on this page.",
+      "Sign in with the Clerk account when the client asks.",
+      "Ask the agent to list your Clerk applications.",
+      "Install Clerk Skills alongside it for framework setup guidance."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Every tool needs a Clerk sign-in, so it cannot be used anonymously."
+    ],
+    "links": {
+      "website": "https://clerk.com",
+      "docs": "https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server",
+      "pricing": "https://clerk.com/pricing"
+    },
+    "checked": "2026-12-17"
   }
 }

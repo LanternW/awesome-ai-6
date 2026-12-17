@@ -921,6 +921,20 @@
         }
       ]
     },
+    "https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add clerk --transport http https://mcp.clerk.com/mcp",
+          "approved": "2026-12-17"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add clerk --url https://mcp.clerk.com/mcp",
+          "approved": "2026-12-17"
+        }
+      ]
+    },
     "https://github.com/googleapis/mcp-toolbox": {
       "commands": [
         {
