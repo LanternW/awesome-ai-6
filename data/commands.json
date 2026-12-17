@@ -1832,6 +1832,25 @@
         }
       ]
     },
+    "https://docs.cartesia.ai/tools/ai/mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http --scope user cartesia-mcp https://mcp.cartesia.ai/mcp",
+          "approved": "2026-12-17"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add cartesia --url https://mcp.cartesia.ai/mcp",
+          "approved": "2026-12-17"
+        },
+        {
+          "label": "uvx",
+          "command": "uvx cartesia-mcp",
+          "approved": "2026-12-17"
+        }
+      ]
+    },
     "https://github.com/PrefectHQ/fastmcp": {
       "commands": [
         {

@@ -652,6 +652,10 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `/plugin install wix@wix`
 - [AssemblyAI MCP Server](https://www.assemblyai.com/docs/mcp-server) - AssemblyAI's hosted server that transcribes, summarizes and analyzes audio on the user's AssemblyAI account. `Freemium`
   - Claude Code: `claude mcp add --transport http assemblyai https://mcp.assemblyai.com/mcp`
+- [Cartesia MCP Server](https://docs.cartesia.ai/tools/ai/mcp) - Cartesia's hosted or local server for text-to-speech, speech-to-text, voice cloning, voice management and pronunciation dictionaries. `Freemium`
+  - Claude Code: `claude mcp add --transport http --scope user cartesia-mcp https://mcp.cartesia.ai/mcp`
+  - Codex: `codex mcp add cartesia --url https://mcp.cartesia.ai/mcp`
+  - uvx: `uvx cartesia-mcp`
 
 ### MCP Tooling
 

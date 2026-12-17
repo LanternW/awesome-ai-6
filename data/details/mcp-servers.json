@@ -7026,5 +7026,47 @@
       "pricing": "https://www.assemblyai.com/pricing"
     },
     "checked": "2026-12-17"
+  },
+  "https://docs.cartesia.ai/tools/ai/mcp": {
+    "summary": "The Cartesia MCP Server exposes Cartesia's voice AI APIs to MCP clients. Agents can list voices, generate speech with control over speed, volume and emotion, transcribe audio, clone voices and manage pronunciation dictionaries. The hosted server signs in through the Cartesia Playground and creates an MCP API key for the organization; a local version runs from PyPI with uvx and a Cartesia API key. Admin keys add credit and agent usage reports.",
+    "pricing": "Free to connect; Cartesia has a free tier and paid plans for API usage.",
+    "requirements": "A Cartesia account; the local version needs uv and a Cartesia API key.",
+    "maker": "Cartesia",
+    "license": "Source available",
+    "highlights": [
+      "Hosted and local options",
+      "Text-to-speech with emotion control",
+      "Speech-to-text",
+      "Voice cloning",
+      "Pronunciation dictionaries"
+    ],
+    "useCases": [
+      "Generating narration from a script",
+      "Transcribing audio files",
+      "Building voice assets for an app or game"
+    ],
+    "gettingStarted": [
+      "Add the hosted server with a command on this page.",
+      "Sign in to the Cartesia Playground when the browser opens.",
+      "Ask the agent to list voices and generate a short clip.",
+      "Use the local uvx version to save audio files directly to disk."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "Claude Desktop"
+    ],
+    "limitations": [
+      "The repository has no license file, so the code is not open source in the formal sense.",
+      "Generated audio counts against the Cartesia plan's credits."
+    ],
+    "links": {
+      "website": "https://cartesia.ai",
+      "github": "https://github.com/cartesia-ai/cartesia-mcp",
+      "docs": "https://docs.cartesia.ai/tools/ai/mcp",
+      "pricing": "https://cartesia.ai/pricing"
+    },
+    "checked": "2026-12-17"
   }
 }
