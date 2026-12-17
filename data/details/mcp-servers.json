@@ -7108,5 +7108,45 @@
       "pricing": "https://www.airtable.com/pricing"
     },
     "checked": "2026-12-17"
+  },
+  "https://basecamp.com/ai": {
+    "summary": "Basecamp MCP is 37signals' hosted server that lets AI assistants work with a Basecamp account. Agents can find and organize projects, add and assign to-dos, move cards between columns, read and post on message boards, find documents and work with schedules and Campfire chats. Users sign in to Basecamp and choose whether the assistant may only read or also make changes, and it only sees what the user can see. Basecamp also offers a command-line tool for the same account.",
+    "pricing": "Included with Basecamp, which has a free plan and paid plans.",
+    "requirements": "A Basecamp account and an MCP client that supports remote servers with OAuth.",
+    "maker": "37signals",
+    "license": "Proprietary",
+    "highlights": [
+      "Hosted with Basecamp sign-in",
+      "Read-only or read-write access",
+      "To-dos and card tables",
+      "Message boards and docs",
+      "Listed in the Claude and ChatGPT directories"
+    ],
+    "useCases": [
+      "Summarizing what happened on a project this week",
+      "Turning meeting notes into assigned to-dos",
+      "Drafting a Friday update from finished work"
+    ],
+    "gettingStarted": [
+      "Add the hosted server with the command on this page.",
+      "Sign in to Basecamp and choose read-only or read-write access.",
+      "Ask the agent what is overdue on your plate.",
+      "On team plans, have an admin allow the connector first."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "ChatGPT",
+      "Codex"
+    ],
+    "limitations": [
+      "The assistant only sees projects the signed-in user can see."
+    ],
+    "links": {
+      "website": "https://basecamp.com",
+      "docs": "https://basecamp.com/ai",
+      "pricing": "https://basecamp.com/pricing"
+    },
+    "checked": "2026-12-17"
   }
 }

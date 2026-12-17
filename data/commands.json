@@ -1664,6 +1664,15 @@
         }
       ]
     },
+    "https://basecamp.com/ai": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http basecamp https://mcp.basecamp.com/mcp",
+          "approved": "2026-12-17"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"
