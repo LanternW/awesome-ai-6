@@ -1216,6 +1216,7 @@ Text-to-video and image-to-video models, avatars and AI video editing.
 
 - [HeyGen](https://www.heygen.com) - AI avatar videos, lip-synced video translation in 175+ languages, and text/image/PPT-to-video. `Freemium`
 - [Synthesia](https://www.synthesia.io) - Business video platform for AI-avatar presenters, dubbing in 140+ languages, and interactive avatar sessions. `Freemium`
+- [SpokesX](https://www.spokesx.com) - AI spokesperson video workspace with brand profiles, reusable AIGC actors, pre-generation credit quotes, human approval gates, and free browser planning tools. `Paid`
 - [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) - Animates a still portrait (human or pet) from a driving video, with fine-grained expression control. `OSS` `NC`
 - [InfiniteTalk](https://github.com/MeiGen-AI/InfiniteTalk) - Audio-driven model that generates unlimited-length talking videos, re-syncing lips, head and body to new audio (built on Wan). `OSS`
 
