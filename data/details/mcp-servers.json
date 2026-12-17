@@ -7187,5 +7187,45 @@
       "pricing": "https://evernote.com/compare-plans"
     },
     "checked": "2026-12-17"
+  },
+  "https://developer.konghq.com/konnect-platform/konnect-mcp/": {
+    "summary": "The Kong Konnect MCP Server lets AI assistants and IDE copilots work with Kong Konnect, Kong's SaaS API management platform. It queries control planes, services, routes, consumers, plugins and vaults, creates debug sessions with active tracing, and queries API request analytics by time, status, consumer, service and route. It also searches Kong's documentation and manages Dev Portal pages and snippets. The same tools power KAi, the assistant inside Konnect, and the server is deployed per region.",
+    "pricing": "Requires a Kong Konnect organization; Konnect is a paid platform with a free trial.",
+    "requirements": "A Konnect account with a personal or system account access token, or a client that supports browser sign-in, and the server URL for the organization's region.",
+    "maker": "Kong",
+    "license": "Proprietary",
+    "highlights": [
+      "Regional hosted endpoints",
+      "Gateway entity queries",
+      "Active tracing debug sessions",
+      "Traffic analytics",
+      "Dev Portal content editing"
+    ],
+    "useCases": [
+      "Debugging a slow API route",
+      "Reviewing gateway configuration from an editor",
+      "Updating Dev Portal pages"
+    ],
+    "gettingStarted": [
+      "Pick the server URL for the region where the Konnect organization lives.",
+      "Create a personal access token in Konnect, or use browser sign-in in clients that support it.",
+      "Follow the client guide on Kong's page to add the server.",
+      "Ask the agent to list services in a control plane."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "VS Code",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "Queries are limited to what the token's role allows and to the chosen region."
+    ],
+    "links": {
+      "website": "https://konghq.com",
+      "docs": "https://developer.konghq.com/konnect-platform/konnect-mcp/",
+      "pricing": "https://konghq.com/pricing"
+    },
+    "checked": "2026-12-17"
   }
 }
