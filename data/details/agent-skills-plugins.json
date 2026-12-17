@@ -3732,5 +3732,46 @@
       "github": "https://github.com/pulumi/agent-skills"
     },
     "checked": "2026-12-17"
+  },
+  "https://github.com/auth0/agent-skills": {
+    "summary": "Auth0 Agent Skills is Auth0's official skill for coding assistants that implement Auth0 authentication. A single auth0 skill reads the project's files, detects the framework and loads the matching reference, then installs the right SDK, creates auth routes, sets environment variables and wires up login and logout. It covers web, mobile, desktop and API authentication and replaces the earlier per-framework skills. It is in the official Claude Code plugin marketplace and the Cursor marketplace.",
+    "pricing": "Free and Apache 2.0 licensed; Auth0 has a free plan and paid plans.",
+    "requirements": "An Auth0 account and an agent that supports Agent Skills or plugins.",
+    "maker": "Okta (Auth0)",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Framework auto-detection",
+      "Web, mobile, desktop and API coverage",
+      "SDK installation and route setup",
+      "In the official Claude Code marketplace",
+      "Single consolidated skill"
+    ],
+    "useCases": [
+      "Adding login to a Next.js or React app",
+      "Protecting an API with Auth0 tokens",
+      "Setting up authentication in a mobile app"
+    ],
+    "gettingStarted": [
+      "Install the plugin with a command on this page.",
+      "Ask the agent to add Auth0 login to the project.",
+      "Invoke the skill by name if a smaller model misses it.",
+      "Replace old per-framework skill names in instruction files."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Gemini CLI",
+      "GitHub Copilot"
+    ],
+    "limitations": [
+      "Guidance covers Auth0 only."
+    ],
+    "links": {
+      "website": "https://auth0.com",
+      "github": "https://github.com/auth0/agent-skills",
+      "docs": "https://auth0.com/docs/quickstart/agent-skills"
+    },
+    "checked": "2026-12-17"
   }
 }

@@ -813,6 +813,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `/plugin marketplace add pulumi/agent-skills`
   - Claude Code: `/plugin install pulumi`
   - Codex: `codex plugin marketplace add pulumi/agent-skills`
+- [Auth0 Agent Skills](https://github.com/auth0/agent-skills) - Auth0's Agent Skills for adding Auth0 login to web, mobile, desktop and API projects, with one skill that detects the framework and loads the matching guide. `OSS`
+  - Claude Code: `claude plugin install auth0@claude-plugins-official`
+  - npx: `npx skills add auth0/agent-skills`
 
 ### Skill Managers & Directories
 

@@ -2508,6 +2508,20 @@
         }
       ]
     },
+    "https://github.com/auth0/agent-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install auth0@claude-plugins-official",
+          "approved": "2026-12-17"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add auth0/agent-skills",
+          "approved": "2026-12-17"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
