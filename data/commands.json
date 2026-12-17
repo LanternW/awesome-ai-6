@@ -1116,6 +1116,20 @@
         }
       ]
     },
+    "https://amplitude.com/docs/amplitude-ai/amplitude-mcp": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http --scope user Amplitude https://mcp.amplitude.com/mcp",
+          "approved": "2026-12-17"
+        },
+        {
+          "label": "Codex",
+          "command": "codex mcp add amplitude --url https://mcp.amplitude.com/mcp",
+          "approved": "2026-12-17"
+        }
+      ]
+    },
     "https://github.com/awslabs/mcp": {
       "commands": [
         {

@@ -6945,5 +6945,45 @@
       "pricing": "https://clerk.com/pricing"
     },
     "checked": "2026-12-17"
+  },
+  "https://amplitude.com/docs/amplitude-ai/amplitude-mcp": {
+    "summary": "The Amplitude MCP Server connects AI clients to an Amplitude organization over OAuth and exposes analytics data, taxonomy and content as tools. Agents can search charts, dashboards, notebooks, experiments and cohorts, run ad-hoc segmentation, funnels and retention, and analyze experiment results. It can also create and edit charts, dashboards, feature flags and metrics, and manage events and properties in the tracking plan. A US server is the default and an EU residency server is available.",
+    "pricing": "Included with Amplitude, which has a free Starter plan and paid plans; MCP service-account authentication is on the Enterprise plan.",
+    "requirements": "An Amplitude account and an MCP client that supports remote servers with OAuth.",
+    "maker": "Amplitude",
+    "license": "Proprietary",
+    "highlights": [
+      "Hosted with OAuth sign-in",
+      "Funnels, retention and segmentation",
+      "Experiment analysis",
+      "Tracking-plan management",
+      "US and EU servers"
+    ],
+    "useCases": [
+      "Answering product questions without building a chart",
+      "Reviewing experiment results",
+      "Cleaning up event taxonomy"
+    ],
+    "gettingStarted": [
+      "Add the server for your data region with a command on this page.",
+      "Sign in to Amplitude when the client asks.",
+      "Ask the agent about a metric or funnel in plain language.",
+      "Grant the write permission in Amplitude roles only to users who should edit content."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "ChatGPT"
+    ],
+    "limitations": [
+      "Write operations need the MCP write permission in Amplitude's role settings."
+    ],
+    "links": {
+      "website": "https://amplitude.com",
+      "docs": "https://amplitude.com/docs/amplitude-ai/amplitude-mcp",
+      "pricing": "https://amplitude.com/pricing"
+    },
+    "checked": "2026-12-17"
   }
 }
