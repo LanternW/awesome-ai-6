@@ -431,6 +431,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
 - [GrowthBook MCP](https://github.com/growthbook/growthbook-mcp) - GrowthBook's server for creating and managing feature flags and experiments, with bundled GrowthBook skills and read and write passthrough to its API. `OSS`
   - npx: `npx @growthbook/mcp`
 - [Optuna MCP](https://github.com/optuna/optuna-mcp) - The Optuna project's server that lets an agent run hyperparameter optimization studies, add trials, plot results and open the Optuna Dashboard. `OSS`
+- [CircleCI MCP Server](https://circleci.com/docs/guides/toolkit/circleci-mcp-overview/) - CircleCI's hosted server for inspecting projects, pipelines, failed jobs, logs, tests and artifacts and for rerunning or canceling workflows. `Freemium`
+  - Claude Code: `claude mcp add --transport http circleci-mcp-server https://mcp.circleci.com/v1/mcp`
 
 ### Databases & Data
 

@@ -6864,5 +6864,46 @@
       "pricing": "https://www.socialfetch.dev/pricing"
     },
     "checked": "2026-12-16"
+  },
+  "https://circleci.com/docs/guides/toolkit/circleci-mcp-overview/": {
+    "summary": "The CircleCI MCP Server is CircleCI's hosted server that lets an AI assistant look into CI runs. It focuses on observing and acting on pipelines: inspecting failures, reading job logs and test results, and rerunning or canceling workflows. Clients sign in with OAuth2 using an existing CircleCI account, or with a personal API token when OAuth is not supported. CircleCI also builds a separate local MCP server into its CLI that covers config authoring, orbs and other administrative tasks.",
+    "pricing": "Uses an existing CircleCI account; CircleCI has a free plan and paid plans.",
+    "requirements": "A CircleCI account with access to the projects and an MCP client that supports remote servers over streamable HTTP.",
+    "maker": "CircleCI",
+    "license": "Proprietary",
+    "highlights": [
+      "Hosted, nothing to install",
+      "OAuth2 sign-in",
+      "Failure and log inspection",
+      "Rerun or cancel workflows",
+      "Listed in the Claude and Cursor directories"
+    ],
+    "useCases": [
+      "Finding why a pipeline failed",
+      "Reading flaky test results from an editor",
+      "Rerunning a workflow without opening the web app"
+    ],
+    "gettingStarted": [
+      "Add the hosted server with the command on this page.",
+      "Sign in to CircleCI in the browser when the client asks.",
+      "Ask the agent about the latest failed pipeline on a branch.",
+      "Use the CircleCI CLI MCP instead when config authoring or orb management is needed."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code",
+      "Windsurf"
+    ],
+    "limitations": [
+      "The hosted server covers a curated set of run-inspection tools; config and orb work needs the CLI-based server."
+    ],
+    "links": {
+      "website": "https://circleci.com",
+      "docs": "https://circleci.com/docs/guides/toolkit/circleci-mcp-overview/",
+      "pricing": "https://circleci.com/pricing/"
+    },
+    "checked": "2026-12-17"
   }
 }
