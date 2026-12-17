@@ -1655,6 +1655,15 @@
         }
       ]
     },
+    "https://support.airtable.com/docs/using-the-airtable-mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http airtable https://mcp.airtable.com/mcp",
+          "approved": "2026-12-17"
+        }
+      ]
+    },
     "https://github.com/figma/mcp-server-guide": {
       "hosts": [
         "figma.com"

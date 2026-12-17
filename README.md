@@ -612,6 +612,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - npx: `npx -y @discourse/mcp@latest`
 - [Lara Translate MCP](https://github.com/translated/lara-mcp) - Translated's hosted server for Lara Translate, adding context-aware translation, language detection, translation memories and glossaries to an agent. `Freemium`
   - Claude Code: `claude mcp add --transport http lara-translate https://mcp.laratranslate.com/v1`
+- [Airtable MCP Server](https://support.airtable.com/docs/using-the-airtable-mcp-server) - Airtable's hosted server for searching and editing records, creating bases, interfaces and forms, and reading automations, with the user's own permissions. `Freemium`
+  - Claude Code: `claude mcp add --transport http airtable https://mcp.airtable.com/mcp`
 
 ### Design & Creative
 

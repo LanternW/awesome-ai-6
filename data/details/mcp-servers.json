@@ -7068,5 +7068,45 @@
       "pricing": "https://cartesia.ai/pricing"
     },
     "checked": "2026-12-17"
+  },
+  "https://support.airtable.com/docs/using-the-airtable-mcp-server": {
+    "summary": "The Airtable MCP Server connects AI tools to Airtable bases with the same permissions the user has in Airtable. Agents can search and analyze data, create and update records, and, for owners and creators, create new bases. It also builds interfaces, interface pages and forms, edits record detail pages and custom elements, reads and organizes automations, and reads a base's skills. Read-only and commenter users can only read data.",
+    "pricing": "Available on all Airtable plans, including the free plan.",
+    "requirements": "An Airtable account with access to the bases and an MCP client that supports remote servers with OAuth.",
+    "maker": "Airtable",
+    "license": "Proprietary",
+    "highlights": [
+      "Hosted with OAuth sign-in",
+      "Permissions mirror Airtable roles",
+      "Record search and editing",
+      "Base, interface and form creation",
+      "Automation inspection"
+    ],
+    "useCases": [
+      "Querying a CRM or project tracker in plain language",
+      "Adding records from meeting notes",
+      "Building an interface page for a team"
+    ],
+    "gettingStarted": [
+      "Add the hosted server with the command on this page.",
+      "Sign in to Airtable and approve the bases the agent may use.",
+      "Ask the agent a question about one base.",
+      "Ask a base owner for creator access if the agent needs to create bases."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "ChatGPT",
+      "Cursor"
+    ],
+    "limitations": [
+      "What the agent can do is limited by the user's role in each base."
+    ],
+    "links": {
+      "website": "https://www.airtable.com",
+      "docs": "https://support.airtable.com/docs/using-the-airtable-mcp-server",
+      "pricing": "https://www.airtable.com/pricing"
+    },
+    "checked": "2026-12-17"
   }
 }
