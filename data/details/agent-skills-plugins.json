@@ -3773,5 +3773,45 @@
       "docs": "https://auth0.com/docs/quickstart/agent-skills"
     },
     "checked": "2026-12-17"
+  },
+  "https://github.com/elastic/agent-skills": {
+    "summary": "Elastic Agent Skills is Elastic's official skill library that teaches AI agents to work with Elasticsearch, Kibana, Elastic Observability, Elastic Security and Elastic Cloud. Skills cover cloud onboarding and provisioning, ES|QL queries, index mapping design, ingesting local files, query optimization, reindexing, search relevance, anomaly detection, cluster health, Kibana alerting rules and Agent Builder. They are grouped into Claude Code plugins per product area. The library is a technical preview.",
+    "pricing": "Free and Apache 2.0 licensed; Elastic has free self-managed options and paid Elastic Cloud plans.",
+    "requirements": "An agent that supports Agent Skills or plugins and access to an Elasticsearch deployment.",
+    "maker": "Elastic",
+    "license": "Apache-2.0",
+    "highlights": [
+      "Per-product plugins",
+      "ES|QL query writing",
+      "Index design and ingest",
+      "Search relevance tuning",
+      "Kibana alerting and Agent Builder"
+    ],
+    "useCases": [
+      "Writing ES|QL queries against a cluster",
+      "Diagnosing a non-green cluster",
+      "Loading CSV or JSON files into an index"
+    ],
+    "gettingStarted": [
+      "Add the marketplace with the command on this page.",
+      "Install the cloud and elasticsearch plugins first, since other skills depend on them.",
+      "Add only the product plugins you use to keep context small.",
+      "Restart the session after installing plugins."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Cursor",
+      "Codex",
+      "Gemini CLI"
+    ],
+    "limitations": [
+      "Technical preview: skills may change.",
+      "Installing every skill adds routing context to each request."
+    ],
+    "links": {
+      "website": "https://www.elastic.co",
+      "github": "https://github.com/elastic/agent-skills"
+    },
+    "checked": "2026-12-17"
   }
 }

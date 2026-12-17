@@ -816,6 +816,9 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
 - [Auth0 Agent Skills](https://github.com/auth0/agent-skills) - Auth0's Agent Skills for adding Auth0 login to web, mobile, desktop and API projects, with one skill that detects the framework and loads the matching guide. `OSS`
   - Claude Code: `claude plugin install auth0@claude-plugins-official`
   - npx: `npx skills add auth0/agent-skills`
+- [Elastic Agent Skills](https://github.com/elastic/agent-skills) - Elastic's Agent Skills for Elasticsearch, Kibana, Elastic Observability, Elastic Security and Elastic Cloud, covering ES|QL, index design, ingest, relevance tuning and alerting. `OSS`
+  - Claude Code: `claude plugin marketplace add https://github.com/elastic/agent-skills`
+  - Claude Code: `claude plugin install elastic-elasticsearch@elastic-agent-skills`
 
 ### Skill Managers & Directories
 

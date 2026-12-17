@@ -2522,6 +2522,20 @@
         }
       ]
     },
+    "https://github.com/elastic/agent-skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude plugin marketplace add https://github.com/elastic/agent-skills",
+          "approved": "2026-12-17"
+        },
+        {
+          "label": "Claude Code",
+          "command": "claude plugin install elastic-elasticsearch@elastic-agent-skills",
+          "approved": "2026-12-17"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {
