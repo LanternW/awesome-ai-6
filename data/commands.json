@@ -1823,6 +1823,15 @@
         }
       ]
     },
+    "https://www.assemblyai.com/docs/mcp-server": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "claude mcp add --transport http assemblyai https://mcp.assemblyai.com/mcp",
+          "approved": "2026-12-17"
+        }
+      ]
+    },
     "https://github.com/PrefectHQ/fastmcp": {
       "commands": [
         {

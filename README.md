@@ -650,6 +650,8 @@ Model Context Protocol servers that connect AI agents to browsers, code hosts, d
   - Claude Code: `claude mcp add --transport http wix-mcp-remote https://mcp.wix.com/mcp`
   - Claude Code: `/plugin marketplace add wix/skills`
   - Claude Code: `/plugin install wix@wix`
+- [AssemblyAI MCP Server](https://www.assemblyai.com/docs/mcp-server) - AssemblyAI's hosted server that transcribes, summarizes and analyzes audio on the user's AssemblyAI account. `Freemium`
+  - Claude Code: `claude mcp add --transport http assemblyai https://mcp.assemblyai.com/mcp`
 
 ### MCP Tooling
 

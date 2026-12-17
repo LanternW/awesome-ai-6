@@ -6985,5 +6985,46 @@
       "pricing": "https://amplitude.com/pricing"
     },
     "checked": "2026-12-17"
+  },
+  "https://www.assemblyai.com/docs/mcp-server": {
+    "summary": "The AssemblyAI MCP Server lets Claude, Cursor and other AI apps call the AssemblyAI speech API on the user's own account. Agents can transcribe audio, summarize it and run Speech Understanding analysis, for example pulling action items from a recorded call. Clients sign in with an AssemblyAI account over OAuth or send an API key. It is separate from AssemblyAI's docs MCP server, which only searches documentation. The server code is MIT licensed on GitHub.",
+    "pricing": "Free to connect; usage is billed to the AssemblyAI account at normal API rates.",
+    "requirements": "An AssemblyAI account and an MCP client that supports remote servers over streamable HTTP.",
+    "maker": "AssemblyAI",
+    "license": "MIT",
+    "highlights": [
+      "Hosted server with account sign-in",
+      "Speech-to-text transcription",
+      "Summaries and Speech Understanding",
+      "Listed in the Claude directory and the MCP Registry",
+      "Open-source server code"
+    ],
+    "useCases": [
+      "Transcribing a meeting recording and listing action items",
+      "Summarizing podcast episodes",
+      "Analyzing customer calls"
+    ],
+    "gettingStarted": [
+      "Add the hosted server with the command on this page.",
+      "Run the MCP authentication step and sign in to AssemblyAI.",
+      "Give the agent an audio file or URL and ask for a transcript.",
+      "Watch API usage, since calls are billed to the account."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Claude Desktop",
+      "Cursor",
+      "VS Code"
+    ],
+    "limitations": [
+      "Transcription is billed at AssemblyAI API rates."
+    ],
+    "links": {
+      "website": "https://www.assemblyai.com",
+      "github": "https://github.com/AssemblyAI/assemblyai-mcp",
+      "docs": "https://www.assemblyai.com/docs/mcp-server",
+      "pricing": "https://www.assemblyai.com/pricing"
+    },
+    "checked": "2026-12-17"
   }
 }
