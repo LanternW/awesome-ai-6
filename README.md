@@ -805,6 +805,10 @@ Skill packs, plugins, subagents and rule files that teach coding agents new work
   - Claude Code: `claude plugin marketplace add pydantic/skills`
   - Claude Code: `claude plugin install logfire@pydantic-skills`
   - Claude Code: `claude plugin install ai@pydantic-skills`
+- [Clerk Skills](https://github.com/clerk/skills) - Clerk's Agent Skills for adding Clerk authentication to any framework, custom sign-in UI, user migration, the Clerk CLI and protecting MCP servers, with a plugin that adds the Clerk MCP server. `OSS`
+  - Claude Code: `/plugin marketplace add clerk/skills`
+  - Claude Code: `/plugin install clerk@clerk-skills`
+  - npx: `npx skills add clerk/skills`
 
 ### Skill Managers & Directories
 

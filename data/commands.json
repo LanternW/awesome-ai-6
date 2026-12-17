@@ -2470,6 +2470,25 @@
         }
       ]
     },
+    "https://github.com/clerk/skills": {
+      "commands": [
+        {
+          "label": "Claude Code",
+          "command": "/plugin marketplace add clerk/skills",
+          "approved": "2026-12-17"
+        },
+        {
+          "label": "Claude Code",
+          "command": "/plugin install clerk@clerk-skills",
+          "approved": "2026-12-17"
+        },
+        {
+          "label": "npx",
+          "command": "npx skills add clerk/skills",
+          "approved": "2026-12-17"
+        }
+      ]
+    },
     "https://github.com/vercel-labs/skills": {
       "commands": [
         {

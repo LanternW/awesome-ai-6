@@ -3651,5 +3651,46 @@
       "github": "https://github.com/pydantic/skills"
     },
     "checked": "2026-12-14"
+  },
+  "https://github.com/clerk/skills": {
+    "summary": "Clerk Skills is Clerk's official collection of Agent Skills for coding agents working with Clerk authentication. A router skill sends the agent to the right specialized skill: framework setup, custom sign-in and sign-up UI, migrating users from another provider, Clerk CLI operations and protecting an MCP server with Clerk. The clerk plugin bundles every skill together with the hosted Clerk MCP server, and is available for Claude Code, Codex, Cursor, GitHub Copilot CLI and Antigravity. The skills can also be installed alone into any agent through the skills CLI.",
+    "pricing": "Free and MIT licensed; Clerk itself has a free plan and paid plans.",
+    "requirements": "An agent that supports Agent Skills or plugins; a Clerk account for the MCP server.",
+    "maker": "Clerk",
+    "license": "MIT",
+    "highlights": [
+      "Router skill picks the right guide",
+      "Framework setup",
+      "Custom auth UI",
+      "User migration",
+      "Bundled Clerk MCP server"
+    ],
+    "useCases": [
+      "Adding authentication to a new app",
+      "Migrating users from another auth provider",
+      "Protecting a self-built MCP server"
+    ],
+    "gettingStarted": [
+      "Add the marketplace and install the plugin with the commands on this page.",
+      "Sign in to the bundled Clerk MCP server from the plugin menu.",
+      "Ask the agent to add Clerk to the current project.",
+      "Enable marketplace auto-update to get new skills."
+    ],
+    "worksWith": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "GitHub Copilot CLI",
+      "Antigravity"
+    ],
+    "limitations": [
+      "Guidance covers Clerk only."
+    ],
+    "links": {
+      "website": "https://clerk.com",
+      "github": "https://github.com/clerk/skills",
+      "docs": "https://clerk.com/docs/guides/ai/skills"
+    },
+    "checked": "2026-12-17"
   }
 }
